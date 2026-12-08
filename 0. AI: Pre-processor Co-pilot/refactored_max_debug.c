@@ -20,7 +20,7 @@ static inline int max_int(int a, int b)
         (void)fprintf(stderr, "[DEBUG] %s:%d (%s): ",                      \
                        __FILE__, __LINE__, __func__);                      \
         (void)fprintf(stderr, __VA_ARGS__);                                \
-        (void)fputc('\\n', stderr);                                       \
+        (void)fputc('\n', stderr);                                         \
     } while (0)
 #else
 #define DEBUG_LOG(...) ((void)0)
@@ -33,10 +33,10 @@ int main(void)
     int result = MAX(10 * 2, 15);
 
     DEBUG_LOG("MAX result = %d", result);
-    printf("MAX result: %d\\n", result);
+    printf("MAX result: %d\n", result);
 
     result = MAX(i++, 5);
-    printf("MAX with i++: %d; i after call: %d\\n", result, i);
+    printf("MAX with i++: %d; i after call: %d\n", result, i);
 
     return 0;
 }
